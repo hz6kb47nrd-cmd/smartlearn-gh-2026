@@ -1,0 +1,19 @@
+{
+  "name": "SMARTLEARN GH",
+  "short_name": "SMARTLEARN GH",
+  "description": "Learn Today. Lead Tomorrow. Mobile-first Ghana NaCCA & GES educational PWA for Primary, JHS, and SHS students.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0B6B3A",
+  "theme_color": "#0B6B3A",
+  "icons": [
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
